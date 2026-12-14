@@ -1,0 +1,164 @@
+{
+  "candidates": {
+    "ablation_closing": {
+      "models": [
+        "segformer_b2_tta"
+      ],
+      "post": {
+        "high": 0.75,
+        "low": 0.44999999999999996,
+        "mode": "closing",
+        "threshold": 0.6
+      }
+    },
+    "ablation_fill_all": {
+      "models": [
+        "segformer_b2_tta"
+      ],
+      "post": {
+        "high": 0.75,
+        "low": 0.44999999999999996,
+        "mode": "fill_all",
+        "threshold": 0.6
+      }
+    },
+    "ablation_filter": {
+      "models": [
+        "segformer_b2_tta"
+      ],
+      "post": {
+        "high": 0.75,
+        "low": 0.44999999999999996,
+        "mode": "filter",
+        "threshold": 0.6
+      }
+    },
+    "ablation_full": {
+      "models": [
+        "segformer_b2_tta"
+      ],
+      "post": {
+        "high": 0.75,
+        "low": 0.44999999999999996,
+        "mode": "full",
+        "threshold": 0.6
+      }
+    },
+    "ablation_grow": {
+      "models": [
+        "segformer_b2_tta"
+      ],
+      "post": {
+        "high": 0.75,
+        "low": 0.44999999999999996,
+        "mode": "grow",
+        "threshold": 0.6
+      }
+    },
+    "ablation_guided": {
+      "models": [
+        "segformer_b2_tta"
+      ],
+      "post": {
+        "high": 0.75,
+        "low": 0.44999999999999996,
+        "mode": "guided",
+        "threshold": 0.6
+      }
+    },
+    "ablation_guided_full": {
+      "models": [
+        "segformer_b2_tta"
+      ],
+      "post": {
+        "high": 0.75,
+        "low": 0.44999999999999996,
+        "mode": "guided_full",
+        "threshold": 0.6
+      }
+    },
+    "ablation_holes": {
+      "models": [
+        "segformer_b2_tta"
+      ],
+      "post": {
+        "high": 0.75,
+        "low": 0.44999999999999996,
+        "mode": "holes",
+        "threshold": 0.6
+      }
+    },
+    "baseline_raw": {
+      "models": [
+        "unet_n800_s42"
+      ],
+      "post": {
+        "mode": "raw",
+        "threshold": 0.5
+      }
+    },
+    "final": {
+      "models": [
+        "segformer_b2_tta"
+      ],
+      "post": {
+        "high": 0.75,
+        "low": 0.44999999999999996,
+        "mode": "filter",
+        "threshold": 0.6
+      }
+    },
+    "source_best_threshold": {
+      "models": [
+        "segformer_b2_tta"
+      ],
+      "post": {
+        "high": 0.75,
+        "low": 0.44999999999999996,
+        "mode": "raw",
+        "threshold": 0.6
+      }
+    },
+    "source_raw": {
+      "models": [
+        "segformer_b2_tta"
+      ]
+    },
+    "source_same_threshold": {
+      "models": [
+        "segformer_b2_tta"
+      ],
+      "post": {
+        "mode": "raw",
+        "threshold": 0.6
+      }
+    }
+  },
+  "models": {
+    "segformer_b2_tta": {
+      "kind": "cnn",
+      "run": "segformer_b2",
+      "signature": {
+        "checkpoint": "d8d7ba1818a233474ab63db54251ce214f47b0cb131eb09b10d3105a971ce29e",
+        "kind": "cnn",
+        "manifest_hash": "883188dd358029194e83f0a995efd9ab8a6f0e21689a380a9ef6dfe6e218171f",
+        "tta": true
+      },
+      "tta": true
+    },
+    "unet_n800_s42": {
+      "kind": "cnn",
+      "run": "unet_n800_s42",
+      "signature": {
+        "checkpoint": "1747780cc80518ea1170eeda26f04bf055c66178b735026cb4d10c6c83fd0fe0",
+        "kind": "cnn",
+        "manifest_hash": "883188dd358029194e83f0a995efd9ab8a6f0e21689a380a9ef6dfe6e218171f",
+        "tta": false
+      },
+      "tta": false
+    }
+  },
+  "selected_post": "t0.6_filter",
+  "selected_source": "segformer_b2_tta",
+  "selection_split": "val"
+}

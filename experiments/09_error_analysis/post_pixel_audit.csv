@@ -1,0 +1,9 @@
+dataset,method,recovered_px,added_fp_px,removed_fp_px,removed_tp_px,changed_frames
+clinicdb,ablation_full,91807,138185,61,19,611
+clinicdb,ablation_grow,91807,138216,0,0,611
+clinicdb,ablation_holes,0,0,0,0,0
+clinicdb,final,0,0,63,19,6
+kvasir,ablation_full,66562,147910,48,27,100
+kvasir,ablation_grow,66562,147941,0,0,100
+kvasir,ablation_holes,0,0,0,0,0
+kvasir,final,0,0,51,27,3

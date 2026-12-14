@@ -1,0 +1,19 @@
+# Python / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.idea/
+
+# Raw datasets & model weights (not tracked in git)
+data/
+kaggle_bundle/
+artifacts/
+*.pt
+*.pth
+*.zip
+*.npz
+
+# Assignment PDF
+coursework_topics.pdf
